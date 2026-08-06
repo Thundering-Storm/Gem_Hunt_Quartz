@@ -16,7 +16,7 @@
                 "index": 0
             }
         ],
-        "extraData": ["ground"]
+        "extraData": ["has_ground"]
     },
     "[2, 1]": {
         "wallData": {
@@ -42,7 +42,7 @@
         "leverData": [
 
         ],
-        "extraData": ["ground"]
+        "extraData": ["has_ground"]
     },
     "[3, 1]": {
         "wallData": {
@@ -64,7 +64,7 @@
         "leverData": [
 
         ],
-        "extraData": ["ground"]
+        "extraData": ["has_ground"]
     },
     "[4, 1]": {
         "wallData": {
@@ -115,7 +115,7 @@
 
         ],
         "extraData": [
-            "ground"
+            "has_ground"
         ]
     },
     "[5, 1]": {
@@ -163,7 +163,7 @@
                 "index": 11
             }
         ],
-        "extraData": ["ground"]
+        "extraData": ["has_ground"]
     },
     "[1, 2]": {
         "wallData": {
@@ -308,20 +308,9 @@
                 }
             ]
         },
-        "leverData": {
-            "lever1": {
-                "position": [],
-                "index": 0
-            },
-            "lever2": {
-                "position": [],
-                "index": 0
-            },
-            "lever3": {
-                "position": [],
-                "index": 0
-            }
-        },
+        "leverData": [
+
+        ],
         "extraData": []
     },
     "[5, 2]": {
@@ -452,14 +441,14 @@
             "switchWalls": [
                 {
                     "position": [0, 994, 1920, 25],
-                    "index": 18,
+                    "index": 16,
                     "switch": true
                 }
             ]
         },
         "leverData": [
             {
-                "position": [1700, 944],
+                "position": [1700, 945],
                 "index": 16
             },
             {
