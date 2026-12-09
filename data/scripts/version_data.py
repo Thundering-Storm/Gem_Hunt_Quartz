@@ -1,0 +1,5 @@
+VERSION = (0, 9, 2, 0)
+VERSION_STR = f'{VERSION[0]}.{VERSION[1]}.{VERSION[2]} patch {VERSION[3]}'
+NAME = f'Gem Hunt Quartz {VERSION_STR}'
+DESCRIPTION = "code rewrite 3/3"
+FULL_NAME = f'{NAME} - {DESCRIPTION}'

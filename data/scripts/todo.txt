@@ -1,0 +1,26 @@
+for 0.10 maybe make a indexData.json that js adds pull list so u dont have to make a list for it
+
+in 0.10 maybe make some sort of title screen that loads all the jsons
+in the title screen add a credits page or smth for all the sfx
+in 0.10 or 0.11 add a pause screen or make it open the title screen or a simmilar thing
+
+later add a sign that has text and stuff like '< normal' '> eazy, hard' '< lever'
+
+make DrawObject have a purpose
+
+maybe make level data like a folder setup instead of js one .json file
+make player class and level class and other classes their own files
+
+make it so that max speed is infuenced by delta_time
+
+make sprites
+
+make max speed have max_speed_idle and max speed sprint
+
+remove future player
+
+make version_data a json file
+
+change variable names so that its more readable
+
+find a way to typecheck the ns classes

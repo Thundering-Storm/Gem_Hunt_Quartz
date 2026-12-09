@@ -35,7 +35,7 @@
                 {
                     "position": [1800, 250, 50, 250],
                     "index": 0,
-                    "switch": false
+                    "switch": true
                 }
             ]
         },
@@ -57,6 +57,7 @@
                 [850, 350, 150, 50],
                 [1100, 210, 150, 50],
                 [1400, 160, 130, 50],
+                [1600, 0, 150, 50],
                 [1895, 0, 25, 1019]
             ],
             "switchWalls": []
@@ -80,22 +81,22 @@
                 {
                     "position": [1845, 25, 50, 200],
                     "index": 8,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [400, 519, 150, 50],
                     "index": 8,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [1845, 650, 50, 200],
                     "index": 9,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [1050, 319, 150, 50],
                     "index": 11,
-                    "switch": true
+                    "switch": false
                 }
             ]
         },
@@ -139,17 +140,17 @@
                 {
                     "position": [200, 25, 50, 200],
                     "index": 8,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [200, 649, 50, 200],
                     "index": 9,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [1600, 460, 50, 200],
                     "index": 10,
-                    "switch": false
+                    "switch": true
                 }
             ]
         },
@@ -159,7 +160,7 @@
                 "index": 8
             },
             {
-                "position": [1400, 620],
+                "position": [1400, 607],
                 "index": 11
             }
         ],
@@ -188,7 +189,7 @@
                 {
                     "position": [1620, 400, 25, 500],
                     "index": 13,
-                    "switch": false
+                    "switch": true
                 }
             ]
         },
@@ -225,7 +226,7 @@
                 {
                     "position": [1158, 0, 50, 252],
                     "index": 12,
-                    "switch": false
+                    "switch": true
                 }
             ]
         },
@@ -257,22 +258,22 @@
                 {
                     "position": [600, 520, 300, 20],
                     "index": 1,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [600, 340, 300, 20],
                     "index": 2,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [600, 160, 300, 20],
                     "index": 3,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [100, 719, 50, 300],
                     "index": 15,
-                    "switch": false
+                    "switch": true
                 }
             ]
         },
@@ -304,7 +305,7 @@
                 {
                     "position": [1500, 0, 50, 300],
                     "index": 4,
-                    "switch": false
+                    "switch": true
                 }
             ]
         },
@@ -345,12 +346,12 @@
                 {
                     "position": [1300, 300, 50, 200],
                     "index": 5,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [0, 994, 1920, 25],
                     "index": 6,
-                    "switch": false
+                    "switch": true
                 }
             ]
         },
@@ -392,12 +393,12 @@
                 {
                     "position": [1720, 770, 50, 225],
                     "index": 14,
-                    "switch": false
+                    "switch": true
                 },
                 {
                     "position": [500, 770, 50, 225],
                     "index": 15,
-                    "switch": false
+                    "switch": true
                 }
             ]
         },
@@ -442,7 +443,7 @@
                 {
                     "position": [0, 994, 1920, 25],
                     "index": 16,
-                    "switch": true
+                    "switch": false
                 }
             ]
         },
@@ -505,7 +506,7 @@
                 {
                     "position": [400, 25, 50, 325],
                     "index": 7,
-                    "switch": false
+                    "switch": true
                 }
             ]
         },
